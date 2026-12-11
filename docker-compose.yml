@@ -1,0 +1,39 @@
+services:
+  gymwear:
+    build: .
+    container_name: gymwear-site
+    ports:
+      - "3001:3001"
+    env_file:
+      - .env
+    environment:
+      HOST: "0.0.0.0"
+      # Inside Docker, postgres is the service hostname, not 127.0.0.1:5433.
+      DATABASE_URL: "postgresql://postgres:gymwear123@postgres:5432/gymwear"
+    volumes:
+      - ./data:/app/data
+    depends_on:
+      postgres:
+        condition: service_healthy
+    restart: unless-stopped
+
+  postgres:
+    image: postgres:16
+    container_name: gymwear-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: gymwear123
+      POSTGRES_DB: gymwear
+    ports:
+      - "5433:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d gymwear"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+
+volumes:
+  postgres_data:

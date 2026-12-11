@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171d1c">
+  <meta name="description" content="GYMWEAR ASTANA — современная спортивная одежда. Локальный демонстрационный интернет-магазин.">
+  <title>GYMWEAR / ASTANA — Move with purpose</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <div class="topnote"><span class="topnote-left">KZ / ASTANA</span><span data-i18n="topnote">Демонстрационный магазин · без реального списания средств</span><span class="topnote-right">GYMWEAR © 2026</span></div>
+  <header class="site-header" id="header">
+    <a class="brand" href="/" aria-label="GYMWEAR">GYM<span>WEAR</span><sup>®</sup></a>
+    <nav class="top-nav" aria-label="Main navigation">
+      <a href="#catalog" data-i18n="navCatalog">Каталог</a>
+      <a href="#story" data-i18n="navAbout">О бренде</a>
+      <a href="#benefits" data-i18n="navBenefits">Преимущества</a>
+    </nav>
+    <div class="header-actions">
+      <div class="lang-switch" aria-label="Language"><button id="langRu" type="button" class="active" data-lang="ru">РУС</button><button id="langKk" type="button" data-lang="kk">ҚАЗ</button></div>
+      <button class="icon-action" id="favoritesBtn" type="button" data-action="favorites" aria-label="Favorites"><svg viewBox="0 0 24 24" fill="none"><path d="M12 20s-8-4.5-8-10a4.5 4.5 0 0 1 8-2.7A4.5 4.5 0 0 1 20 10c0 5.5-8 10-8 10Z" stroke="currentColor" stroke-width="1.6"/></svg></button>
+      <button id="accountBtn" class="account-btn" type="button" data-action="account" data-i18n="signIn">Войти</button>
+      <button class="cart-button" id="cartBtn" type="button" data-action="cart"><span data-i18n="cart">Корзина</span><span id="cartBadge">0</span></button>
+    </div>
+  </header>
+  <main id="mainSite">
+    <section class="hero container" aria-label="GYMWEAR campaign">
+      <div class="hero-main">
+        <div class="hero-overline"><span class="dot"></span><span data-i18n="heroOverline">Коллекция / 2026</span><span class="hero-overline-rule"></span><span>01 / 04</span></div>
+        <h1><span data-i18n="heroLine1">ТВОЯ</span><br><em data-i18n="heroLine2">ФОРМА.</em><br><span data-i18n="heroLine3">ТВОИ ПРАВИЛА.</span></h1>
+        <p class="hero-description" data-i18n="heroDesc">Спортивная одежда с характером. Для зала, города и всего, что между ними. Никаких лишних правил.</p>
+        <div class="hero-bottom"><a href="#catalog" class="solid-btn"><span data-i18n="shopCollection">Смотреть коллекцию</span><span>↗</span></a><span class="hero-mini" data-i18n="heroMini">Собрано с вниманием к деталям.</span></div>
+      </div>
+      <div class="hero-image"><img src="/assets/editorial-2.webp" alt="Спортивный образ GYMWEAR" loading="eager"><div class="image-watermark">GYM<br>WEAR</div><div class="hero-image-label"><span>FORM / 001</span><span>STRENGTH IN MOTION.</span></div></div>
+    </section>
+    <div class="underhero container"><span>EST. ASTANA — 2026</span><span data-i18n="taglineStrip">ОДЕЖДА ДЛЯ ДВИЖЕНИЯ, А НЕ ДЛЯ ВИТРИНЫ</span><span>01 — 08</span></div>
+
+    <section id="catalog" class="catalog-section container">
+      <div class="section-intro"><div><p class="eyebrow"><span class="marker"></span> 01 / GYMWEAR SHOP</p><h2 data-i18n="catalogTitle">Твоя коллекция.</h2><p class="section-sub" data-i18n="catalogSub">Вещи, которые работают в движении. Выбери свой ритм.</p></div><span class="vertical-note" data-i18n="pieces">КАЖДАЯ ДЕТАЛЬ ИМЕЕТ ЗНАЧЕНИЕ</span></div>
+      <div class="catalog-tools"><div class="filter-list" id="filters"><button class="filter active" data-filter="all" data-i18n="all">Все модели</button><button class="filter" data-filter="tee" data-i18n="tee">Футболки</button><button class="filter" data-filter="tank" data-i18n="tank">Майки</button><button class="filter" data-filter="bottom" data-i18n="bottom">Низ</button><button class="filter" data-filter="protein" data-i18n="protein">Протеин</button><button class="filter" data-filter="gainer" data-i18n="gainer">Гейнер</button><button class="filter" data-filter="creatine" data-i18n="creatine">Креатин</button></div><div class="search-sort"><label class="search-field"><span class="sr-only" data-i18n="search">Поиск</span><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><input id="searchInput" data-i18n-placeholder="searchPlaceholder" placeholder="Поиск по коллекции" autocomplete="off"></label><select id="sortSelect" aria-label="Sort"><option value="default" data-i18n="sortPopular">Популярные</option><option value="priceUp" data-i18n="sortPriceUp">Цена: по возрастанию</option><option value="priceDown" data-i18n="sortPriceDown">Цена: по убыванию</option></select></div></div>
+      <button class="secondary" data-action="compare-open" data-i18n="compareTitle">Сравнение товаров</button><div class="results-line"><span id="productCount">—</span><span data-i18n="productsFound">МОДЕЛЕЙ В КОЛЛЕКЦИИ</span></div>
+      <div class="products-grid" id="productsGrid"><p class="empty-card" data-i18n="loading">Загрузка каталога...</p></div>
+    </section>
+
+    <section class="story-section container" id="story"><div class="story-visual"><img src="/assets/editorial-1.webp" alt="GYMWEAR athletic clothing" loading="lazy"><span>GYMWEAR / SELECTED</span></div><div class="story-copy"><p class="eyebrow">02 / THE PHILOSOPHY</p><h2 data-i18n="storyTitle">Сильнее стандартов.</h2><p data-i18n="storyText">Одежда не должна отвлекать от главного. Чистые линии, комфортные материалы и свобода двигаться так, как тебе удобно.</p><div class="story-divider"></div><div class="story-points"><div><b>01</b><span data-i18n="storyPoint1">Комфорт без компромиссов</span></div><div><b>02</b><span data-i18n="storyPoint2">Форма под твой ритм</span></div><div><b>03</b><span data-i18n="storyPoint3">Только необходимое</span></div></div><a class="text-link" href="#catalog"><span data-i18n="goCatalog">Перейти к каталогу</span> ↗</a></div></section>
+
+    <section class="feature-strip container" id="benefits"><div><span class="feature-icon">↗</span><strong data-i18n="benefit1">Быстрый выбор размера</strong><p data-i18n="benefit1desc">Подбор размера по параметрам за минуту.</p></div><div><span class="feature-icon">⌁</span><strong data-i18n="benefit2">История заказов</strong><p data-i18n="benefit2desc">Все покупки и статусы в аккаунте.</p></div><div><span class="feature-icon">◈</span><strong data-i18n="benefit3">GYMWEAR BONUS</strong><p data-i18n="benefit3desc">5% бонусами после завершения заказа.</p></div></section>
+  </main>
+  <footer class="site-footer"><div class="container footer-top"><div><div class="footer-brand">GYM<span>WEAR</span><sup>®</sup></div><p data-i18n="footerPhrase">Не следуй форме. Создавай свою.</p></div><div class="footer-links"><a href="#catalog" data-i18n="navCatalog">Каталог</a><a href="#story" data-i18n="navAbout">О бренде</a><button data-action="size-guide" data-i18n="sizeGuide">Подобрать размер</button></div></div><div class="container footer-bottom"><span>ASTANA, KAZAKHSTAN</span><span data-i18n="demoFooter">Учебный демо-проект. Реальные платежи не подключены.</span><span>© GYMWEAR 2026</span></div></footer>
+
+  <div class="backdrop" id="drawerBackdrop" hidden></div>
+  <aside class="drawer" id="drawer" aria-label="Cart" aria-hidden="true"><div class="drawer-header"><p class="eyebrow">GYMWEAR / EDIT</p><button type="button" class="close-icon" data-action="close-drawer" aria-label="Close">×</button></div><div id="drawerInner"></div></aside>
+  <dialog id="modal" class="modal"><button type="button" data-action="close-modal" class="close-icon modal-close" aria-label="Close">×</button><div id="modalInner"></div></dialog>
+  <div id="adminView" class="admin-view" hidden><aside class="admin-sidebar"><div class="admin-logo">GYMWEAR<small>CONTROL ROOM / LOCAL</small></div><div id="adminNav" class="admin-nav"></div><button class="admin-back" data-action="admin-back" type="button"><span data-i18n="backStore">← Вернуться в магазин</span></button></aside><div class="admin-body"><div class="admin-topbar"><div><span class="eyebrow">GYMWEAR / ADMIN</span><h2 id="adminHeading">Dashboard</h2></div><div class="admin-top-right"><div class="lang-switch"><button data-lang="ru" class="active">РУС</button><button data-lang="kk">ҚАЗ</button></div><span id="adminIdentity"></span><button data-action="admin-back" class="admin-topclose">×</button></div></div><div id="adminContent" class="admin-content"></div></div></div>
+  <div class="toast" role="status" aria-live="polite" id="toast"></div>
+</body>
+</html>

@@ -1,0 +1,16 @@
+Node.js 22.16+ ұсынылады.
+ZIP архивін ашыңыз. package.json тұрған папкада PowerShell ашыңыз.
+npm install
+npm run dev
+http://localhost:3001
+Admin: admin@gymwear.local / 12345678 (demo)
+Клиент ретінде тіркеліңіз, M өлшемінен 1 дана сатып алыңыз.
+Админ -> Товары: қалдық 12 -> 11.
+Админ -> Заказы: processing -> packed -> shipped -> completed.
+Клиент -> Жеке кабинет -> Қайтарымдар -> Өтінім жіберу.
+Админ -> Возвраты -> Одобрить (тауар нақты қайтарылды деп есептеледі).
+Қалдық 11 -> 12. Қайта мақұлдау мүмкін емес.
+Админ -> SQL / Деректер қоры: нақты SQLite SELECT нәтижелері.
+DB Browser for SQLite арқылы data/gymwear.sqlite3 ашуға болады; SQL_DEMO.sql сұрауларын орындаңыз.
+Бұл нұсқа Node.js + SQLite; PostgreSQL/Prisma/Next.js/NestJS/MinIO/Docker емес.
+Қайтарым толық тапсырысқа жасалады; нақты ақша мен бонустар қайтарылмайды.

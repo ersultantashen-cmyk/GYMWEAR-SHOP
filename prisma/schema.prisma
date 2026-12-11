@@ -1,0 +1,17 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model ProductVariant {
+  id        Int     @id @default(autoincrement())
+  productId Int?    @map("product_id")
+  color     String? @db.VarChar(50)
+  size      String? @db.VarChar(10)
+  stock     Int?    @default(0)
+
+  @@map("product_variants")
+}
