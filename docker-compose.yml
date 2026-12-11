@@ -5,10 +5,10 @@ services:
     ports:
       - "3001:3001"
     env_file:
-      - .env
+      - path: .env
+        required: false
     environment:
       HOST: "0.0.0.0"
-      # Inside Docker, postgres is the service hostname, not 127.0.0.1:5433.
       DATABASE_URL: "postgresql://postgres:gymwear123@postgres:5432/gymwear"
     volumes:
       - ./data:/app/data
